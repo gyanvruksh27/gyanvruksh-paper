@@ -14,5 +14,13 @@
 "title": "ધોરણ 10 — વિજ્ઞાન",
 "file": "data/std10_sci.json",
 "autoLoad": true
+},
+{
+"id": "std9_maths",
+"standard": "10",
+"subject": "વિજ્ઞાન",
+"title": "ધોરણ 10 — વિજ્ઞાન",
+"file": "data/std9_maths.json",
+"autoLoad": true
 } 
 ]
