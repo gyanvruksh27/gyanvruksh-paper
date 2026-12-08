@@ -16,10 +16,10 @@
 "autoLoad": true
 },
 {
-"id": "std9_maths",
-"standard": "10",
-"subject": "વિજ્ઞાન",
-"title": "ધોરણ 10 — વિજ્ઞાન",
+"id": "std10_maths",
+"standard": "9",
+"subject": "ગણિત",
+"title": "ધોરણ 9 — ગણિત",
 "file": "data/std9_maths.json",
 "autoLoad": true
 } 
