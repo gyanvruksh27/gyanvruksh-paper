@@ -22,5 +22,13 @@
 "title": "ધોરણ 9 — ગણિત",
 "file": "data/std9_maths.json",
 "autoLoad": true
-} 
+},
+{
+"id": "std9_sci",
+"standard": "9",
+"subject": "વિજ્ઞાન",
+"title": "ધોરણ 9 — વિજ્ઞાન",
+"file": "data/std9_sci.json",
+"autoLoad": true
+}
 ]
